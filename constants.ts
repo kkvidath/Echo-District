@@ -4,7 +4,7 @@ import { Article, ArticleCategory, Product, Spotlight } from './types';
 export const HERO_ARTICLES: Article[] = [
   {
     id: 'hero-1',
-    title: "The Future Starts Here: Visiting Roland’s Radical New Headquarters",
+    title: "Echo District is taking big steps in the industry with their new event series",
     category: ArticleCategory.FEATURES,
     image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=1000",
     excerpt: "Roland unveiled its new global headquarters and we were there to see it. A deep dive into the innovation lab reshaping music.",
@@ -141,34 +141,34 @@ export const ARCHIVE_ARTICLES: Article[] = [
 ];
 
 export const FEATURES_LIST: Article[] = [
-    {
-      id: 'feat-1',
-      title: "Inside The Studio: Four Tet",
-      category: ArticleCategory.FEATURES,
-      image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=1000",
-      excerpt: "Kieran Hebden opens up about his creative process, his favorite gear, and how he constructs his intricate soundscapes."
-    },
-    {
-      id: 'feat-2',
-      title: "The History of Acid House",
-      category: ArticleCategory.FEATURES,
-      image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=1000",
-      excerpt: "Tracing the origins of the squelchy 303 sound from Chicago to the UK rave scene and beyond."
-    },
-    {
-      id: 'feat-3',
-      title: "Mastering for Vinyl in the Digital Age",
-      category: ArticleCategory.FEATURES,
-      image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=1000",
-      excerpt: "Experts weigh in on the challenges and nuances of preparing digital mixes for wax."
-    },
-    {
-      id: 'feat-4',
-      title: "Underground Berlin: Beyond Berghain",
-      category: ArticleCategory.FEATURES,
-      image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=1000",
-      excerpt: "A guide to the smaller, intimate venues keeping the spirit of Berlin's techno scene alive."
-    }
+  {
+    id: 'feat-1',
+    title: "Inside The Studio: Four Tet",
+    category: ArticleCategory.FEATURES,
+    image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=1000",
+    excerpt: "Kieran Hebden opens up about his creative process, his favorite gear, and how he constructs his intricate soundscapes."
+  },
+  {
+    id: 'feat-2',
+    title: "The History of Acid House",
+    category: ArticleCategory.FEATURES,
+    image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=1000",
+    excerpt: "Tracing the origins of the squelchy 303 sound from Chicago to the UK rave scene and beyond."
+  },
+  {
+    id: 'feat-3',
+    title: "Mastering for Vinyl in the Digital Age",
+    category: ArticleCategory.FEATURES,
+    image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=1000",
+    excerpt: "Experts weigh in on the challenges and nuances of preparing digital mixes for wax."
+  },
+  {
+    id: 'feat-4',
+    title: "Underground Berlin: Beyond Berghain",
+    category: ArticleCategory.FEATURES,
+    image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=1000",
+    excerpt: "A guide to the smaller, intimate venues keeping the spirit of Berlin's techno scene alive."
+  }
 ];
 
 export const ALL_FEATURES = [
@@ -473,8 +473,8 @@ export const NAV_LINKS = [
   { name: 'Features', href: '#features-section' },
   { name: 'Spotlights', href: '#spotlight-section' },
   { name: 'Interviews', href: '#interviews-section' },
-  { 
-    name: 'Video', 
+  {
+    name: 'Video',
     href: '#video-section',
     dropdown: [
       { name: 'Echo Rooms', route: 'video-archive' },
