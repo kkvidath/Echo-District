@@ -6,7 +6,7 @@ export const HERO_ARTICLES: Article[] = [
     id: 'hero-1',
     title: "Echo District is taking big steps in the industry with their new event series",
     category: ArticleCategory.FEATURES,
-    image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=1000",
+    image: "/banner.jpg",
     excerpt: "Roland unveiled its new global headquarters and we were there to see it. A deep dive into the innovation lab reshaping music.",
     author: "Attack Team",
     date: "Jan 28, 2026"
