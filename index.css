@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "League Spartan", ui-sans-serif, system-ui, sans-serif;
+  --font-condensed: "League Spartan", ui-sans-serif, system-ui, sans-serif;
+
+  --color-attack-black: #111111;
+  --color-attack-red: #FF3333;
+  --color-attack-cream: #f4f4f5;
+  --color-attack-blue: #457b9d;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Smooth Image Zoom Transition */
+.img-zoom-container {
+  overflow: hidden;
+}
+.img-zoom {
+  transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.group:hover .img-zoom {
+  transform: scale(1.05);
+}
+
+@layer base {
+  body {
+    @apply bg-white text-attack-black antialiased selection:bg-attack-red selection:text-white;
+  }
+}
