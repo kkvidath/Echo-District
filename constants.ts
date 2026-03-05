@@ -4,7 +4,7 @@ import { Article, ArticleCategory, Product, Spotlight } from './types';
 export const HERO_ARTICLES: Article[] = [
   {
     id: 'hero-1',
-    title: "Echo District is taking big steps in the industry with their new event series",
+    title: "Echo Province is taking big steps in the industry with their new event series",
     category: ArticleCategory.FEATURES,
     image: "/banner.jpg",
     excerpt: "Roland unveiled its new global headquarters and we were there to see it. A deep dive into the innovation lab reshaping music.",
